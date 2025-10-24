@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es"></html>
+<head>:
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOMÁS GABRIEL CABRA CASTRO</title>
+</head>
+<body>:
+    <h1>BIENVENIDOS A MI PRIMERA PAGINA WEB</h1>
+    <h2>Tomás Gabriel Cabra Castro</h2>
+    <h3>Colegio Maria Currea Manrique</h3>
+    <h4>David Santiago Pereira Uribe</h4>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum dolore officia distinctio! Eaque unde maiores in et voluptatem reprehenderit? Quia quam, reprehenderit quibusdam ut et fugiat ipsam maxime optio blanditiis!
+    </p>
+    <img src="../PORTAFOLIO/istockphoto-1029265614-612x612.jpg" alt="gato1">
+     <img src="../PORTAFOLIO/photo-1581928520011-5668fdbc091f.jpg" alt="gato2">
+</body>
+</html>
